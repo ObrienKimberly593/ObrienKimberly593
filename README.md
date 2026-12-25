@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hi all, I'm ObrienKimberly593 🔧
 
-<!--
-**ObrienKimberly593/ObrienKimberly593** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer engineering student who is into origami
 
-Here are some ideas to get you started:
+Hi there! Writing more Zig. Mostly Rust. Into home labs and coffee brewing. Conversational Vietnamese.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Curious about:** APIs, databases and developer tooling
+
+**A few things about me:** Computer engineering student · Rust.
+
+**Currently:** Building a data pipeline; Exploring CSS; Around Valparaiso.
+
+**Daily drivers:** `Zig` · `Ruby` · `Java & Kotlin` · `JavaScript & React` · `Bash` · `HTML & CSS`
+
+**Fun fact:** I debug better after coffee.
